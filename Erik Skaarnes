@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>eriks butik</title>
+    <title>Eriks butikk</title>
     <style>
         body {
             font-family: 'Helvetica', sans-serif;
@@ -36,8 +36,8 @@
 </head>
 <body>
     <header>
-        <h1>Your Name</h1>
-        <p>Trick Knives and Holiday Gifts</p>
+        <h1>Eriks butikk</h1>
+        <p>Trick knives, holiday gifts og Minecraft</p>
     </header>
 
     <section>
@@ -52,8 +52,14 @@
         <!-- Add your content here, such as images and descriptions -->
     </section>
 
+    <section>
+        <h2>Minecraft</h2>
+        <p>Ett Minecraft-eventyr med blokker, bygging og kreativitet.</p>
+        <!-- Add your content here, such as images and descriptions -->
+    </section>
+
     <footer>
-        <p>&copy; 2023 Your Name. All rights reserved.</p>
+        <p>&copy; 2026 Eriks butikk. All rights reserved.</p>
     </footer>
 </body>
 </html>
